@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/TableIt.Core/TableIt.Core.csproj" />
+    <Project Path="src/TableIt.Data/TableIt.Data.csproj" />
+    <Project Path="src/TableIt.Reporting/TableIt.Reporting.csproj" />
+    <Project Path="src/TableIt.WinForms/TableIt.WinForms.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/TableIt.Core.Tests/TableIt.Core.Tests.csproj" />
+  </Folder>
+</Solution>
